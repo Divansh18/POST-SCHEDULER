@@ -22,11 +22,7 @@ def load_env() -> None:
 
 def resolve_image_path() -> Path:
     """Find the image to upload, preferring the project root copy."""
-    root_image = PROJECT_ROOT / "image.png"
-    images_dir_image = PROJECT_ROOT / "images" / "image.png"
-
-    if root_image.exists():
-        return root_image
+    root_imagemage
 
     if images_dir_image.exists():
         return images_dir_image

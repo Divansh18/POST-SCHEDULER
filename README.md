@@ -31,20 +31,10 @@ Note: Do not store real credentials in version control or public README. Put sec
 python3 -m backend.main add --caption "Launch" --image "/path/to.png" --schedule-at 2025-12-01T09:00:00
 
 # Publish immediately
-python3 -m backend.main post-now --caption "Hello" --image "/path/to.png"
+python3 ersisted in `data/scheduled_posts.json`.
 
-# Run the scheduler to process due posts
-python3 -m backend.main run-scheduler
-```
-
-- Scheduled posts are persisted in `data/scheduled_posts.json`.
-
-## Security
-- Keep credentials out of the README and repository.
-- Use environment variables (e.g. `INSTAGRAM_USERNAME`, `INSTAGRAM_PASSWORD`) or a local `.env` file listed in `.gitignore`.
-
-## Tests
-Run `pytest` to execute tests.
+## Secur
+- Keep c execute tests.
 
 ---
 
